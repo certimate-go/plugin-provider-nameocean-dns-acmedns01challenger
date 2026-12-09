@@ -1,0 +1,6 @@
+{
+  "plugin.nameocean-dns.name": "NameOcean",
+  "plugin.nameocean-dns.description": "通过 NameOcean 完成 ACME DNS-01 验证。",
+  "plugin.nameocean-dns.access.apiKey": "API 密钥",
+  "plugin.nameocean-dns.config.httpTimeout": "HTTP 超时"
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nameocean-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.nameocean-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

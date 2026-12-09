@@ -1,0 +1,6 @@
+{
+  "plugin.nameocean-dns.name": "NameOcean",
+  "plugin.nameocean-dns.description": "ACME DNS-01 via NameOcean.",
+  "plugin.nameocean-dns.access.apiKey": "API token",
+  "plugin.nameocean-dns.config.httpTimeout": "API request timeout in seconds"
+}

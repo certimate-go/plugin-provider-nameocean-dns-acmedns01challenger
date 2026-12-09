@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nameocean-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.nameocean-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
